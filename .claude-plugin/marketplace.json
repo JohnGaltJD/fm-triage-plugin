@@ -1,0 +1,37 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fm-triage",
+  "metadata": {
+    "description": "Facility management maintenance triage. Categorize, prioritize, route, and cost maintenance requests using domain expertise from commercial real estate operations and asset management."
+  },
+  "owner": {
+    "name": "Queen City Automation",
+    "url": "https://queencityautomation.com"
+  },
+  "plugins": [
+    {
+      "name": "fm-triage",
+      "description": "Maintenance triage and CMMS optimization for facility management teams. Instantly categorize requests across 10 maintenance domains, assign priority levels with SLA-aware response times, route to the correct vendor/team, and estimate costs. Includes work order assessment for CMMS audit and optimization.",
+      "version": "2026.3.8.1700",
+      "author": {
+        "name": "Queen City Automation",
+        "url": "https://queencityautomation.com"
+      },
+      "source": "./",
+      "category": "operations",
+      "homepage": "https://queencityautomation.com/fm",
+      "tags": [
+        "facility-management",
+        "maintenance",
+        "triage",
+        "cmms",
+        "work-orders",
+        "maintainx",
+        "building-operations",
+        "commercial-real-estate",
+        "preventive-maintenance",
+        "vendor-management"
+      ]
+    }
+  ]
+}

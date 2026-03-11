@@ -1,0 +1,13 @@
+{
+  "name": "fm-triage",
+  "description": "Facility management maintenance triage for Claude. Categorize, prioritize, route, and cost maintenance requests instantly. Built for FM teams using CMMS platforms like MaintainX, Limble, and UpKeep.",
+  "version": "2026.3.8.1700",
+  "author": {
+    "name": "Queen City Automation",
+    "url": "https://queencityautomation.com"
+  },
+  "homepage": "https://queencityautomation.com/fm",
+  "repository": "https://github.com/JohnGaltJD/fm-triage-plugin",
+  "commands": "./.claude/commands",
+  "skills": "./.claude/skills"
+}
